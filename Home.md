@@ -4,3 +4,4 @@
 * [v0.0.2 -- Stylus with Express](https://github.com/zhentian-wan/MEANAppsFiles/wiki/v0.0.2-Add-Node,-Stylus-to-the-project)
 * [v0.0.3 -- Add AngularJS to the application](https://github.com/zhentian-wan/MEANAppsFiles/wiki/v0.0.3-Add-angular-js)
 * [v0.0.4 -- Add MongoDb to the application](https://github.com/zhentian-wan/MEANAppsFiles/wiki/v0.0.4-Add-MongoDB)
+* [v0.0.5 -- Deploy to Heroku](https://github.com/zhentian-wan/MEANAppsFiles/wiki/v0.0.5-Deploy-to-Heroku)
