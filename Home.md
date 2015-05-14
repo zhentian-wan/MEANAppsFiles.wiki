@@ -7,3 +7,4 @@
 * [v0.0.5 -- Deploy to Heroku](https://github.com/zhentian-wan/MEANAppsFiles/wiki/v0.0.5-Deploy-to-Heroku)
 * [v0.0.6 -- Refactor](https://github.com/zhentian-wan/MEANAppsFiles/wiki/v0.0.6----Refactor)
 * [v0.0.7 -- Authentication](https://github.com/zhentian-wan/MEANAppsFiles/wiki/v0.0.7----Authentication)
+* [v0.0.8 -- Security and logout](https://github.com/zhentian-wan/MEANAppsFiles/wiki/v0.0.8----Security-and-logout)
