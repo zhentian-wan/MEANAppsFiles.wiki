@@ -10,3 +10,4 @@
 * [v0.0.8 -- Security and logout](https://github.com/zhentian-wan/MEANAppsFiles/wiki/v0.0.8----Security-and-logout)
 * [v0.0.9 -- Angular $resource & Authorication](https://github.com/zhentian-wan/MEANAppsFiles/wiki/v0.0.9----Angular-$resource-for-Authorication)
 * [v0.0.10 -- Finish Authorizaiton](https://github.com/zhentian-wan/MEANAppsFiles/wiki/v0.0.10----Finish-Authorization)
+* [v0.0.11 -- Set up Client side testing](https://github.com/zhentian-wan/MEANAppsFiles/wiki/v0.0.11---Set-up-Client-Side-Testing)
