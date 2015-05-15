@@ -8,5 +8,5 @@
 * [v0.0.6 -- Refactor](https://github.com/zhentian-wan/MEANAppsFiles/wiki/v0.0.6----Refactor)
 * [v0.0.7 -- Authentication](https://github.com/zhentian-wan/MEANAppsFiles/wiki/v0.0.7----Authentication)
 * [v0.0.8 -- Security and logout](https://github.com/zhentian-wan/MEANAppsFiles/wiki/v0.0.8----Security-and-logout)
-* [v0.0.9 -- Angular $resource & Authorication]()
+* [v0.0.9 -- Angular $resource & Authorication](https://github.com/zhentian-wan/MEANAppsFiles/wiki/v0.0.9----Angular-$resource-for-Authorication)
 * [v0.0.10 -- Finish Authorizaiton](https://github.com/zhentian-wan/MEANAppsFiles/wiki/v0.0.10----Finish-Authorization)
