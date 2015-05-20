@@ -15,3 +15,5 @@
 * [v0.0.13-14 -- Update user profile](https://github.com/zhentian-wan/MEANAppsFiles/wiki/v0.0.13-14-Update-user-profile)
 * [v0.0.15 -- Course list, sort, filter and caching](https://github.com/zhentian-wan/MEANAppsFiles/wiki/v0.0.15-----Course-list,-sort,-filter,-caching)
 * [v0.0.16 -- Course Detail, caching engine](https://github.com/zhentian-wan/MEANAppsFiles/wiki/v0.0.16----Course-Detail,--caching-engine)
+
+***
