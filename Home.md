@@ -1,6 +1,6 @@
 # CONTENT
 
-[Go to APP](https://boiling-coast-3449.herokuapp.com/)
+[Go to APP](https://mean-learning.herokuapp.com/)
 
 * [v0.0.1 -- Hello Wrold](https://github.com/zhentian-wan/MEANAppsFiles/wiki/v0.0.1)
 * [v0.0.2 -- Stylus with Express](https://github.com/zhentian-wan/MEANAppsFiles/wiki/v0.0.2-Add-Node,-Stylus-to-the-project)
