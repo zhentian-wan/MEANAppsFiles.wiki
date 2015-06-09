@@ -19,3 +19,5 @@
 * [v0.0.16 -- Course Detail, caching engine](https://github.com/zhentian-wan/MEANAppsFiles/wiki/v0.0.16----Course-Detail,--caching-engine)
 
 ***
+
+* [v0.1.4 -- Add animation to the site]()
