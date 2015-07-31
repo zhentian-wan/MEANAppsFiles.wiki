@@ -1,11 +1,11 @@
 Gulp runs the default task by default.
 
-***js
+```js
 var runSequence = require('run-sequence');
 gulp.task('default', function(callback){
     runSequence('build', callback);
 })
-***
+```
 Because gulp can run the tasks async, so we can use _run-sequence_ lib.
 We need to provide a callback as a async hint to tell gulp using async.
 
