@@ -30,5 +30,5 @@
 * [Gulp copy file and delete file](https://github.com/zhentian-wan/MEANAppsFiles/wiki/Gulp-copy-file-and-delete-file)
 * [Gulp browserfiy, uglify with gulp-util](https://github.com/zhentian-wan/MEANAppsFiles/wiki/Gulp-browserify,-uglify-with-gulp-util)
 * [gulp.watch for true automation](https://github.com/zhentian-wan/MEANAppsFiles/wiki/gulp.watch-for-true-automation)
-* [LiveReload and web server]()
+* [LiveReload and web server](https://github.com/zhentian-wan/MEANAppsFiles/wiki/LiveReload)
 * [Keep Gulp running with Plumber](https://github.com/zhentian-wan/MEANAppsFiles/wiki/Keep-gulp-running-with-Plumber)
