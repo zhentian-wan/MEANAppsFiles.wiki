@@ -4,6 +4,8 @@ npm install gulp-connect --save-dev
 ```
 
 ```js
+var connect = require('gulp-connect');
+
 gulp.task('connect', connect.server({
     root: ['./build'],
     open: {browser: 'Google Chrome'}
