@@ -35,6 +35,6 @@ gulp.task('copy-vendor-js', function() {
 });
 ```
 
-In 'build' task, we run 'clean' and 'copy-build' task at the same time.
+In 'build' task, we run 'clean' task first then 'copy-build'.
 
 In 'copy-build', we define three sub-tasks which copy-build should work.
