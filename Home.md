@@ -29,4 +29,4 @@
 * [Gulp task](https://github.com/zhentian-wan/MEANAppsFiles/wiki/Gulp-task)
 * [Gulp copy file and delete file](https://github.com/zhentian-wan/MEANAppsFiles/wiki/Gulp-copy-file-and-delete-file)
 * [Gulp browserfiy, uglify with gulp-util](https://github.com/zhentian-wan/MEANAppsFiles/wiki/Gulp-browserify,-uglify-with-gulp-util)
-* [gulp.watch for true automation]()
+* [gulp.watch for true automation](https://github.com/zhentian-wan/MEANAppsFiles/wiki/gulp.watch-for-true-automation)
