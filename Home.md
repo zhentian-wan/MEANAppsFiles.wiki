@@ -25,7 +25,7 @@
 
 ***
 ### Gulp Automation
-* [Set up gulp]()
+* [Set up gulp](https://github.com/zhentian-wan/MEANAppsFiles/wiki/Set-up-gulp)
 * [Gulp task]()
 * [Gulp copy file and delete file]()
 * [Gulp browserfiy, uglify with gulp-util]()
