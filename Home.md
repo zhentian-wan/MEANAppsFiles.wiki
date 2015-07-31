@@ -22,3 +22,10 @@
 
 * [v0.1.5 -- Add animation to the site](https://github.com/zhentian-wan/MEANAppsFiles/wiki/v0.1.4----Add-animation-to-the-site)
 * [v0.1.6 -- Add api-check](https://github.com/zhentian-wan/MEANAppsFiles/wiki/v0.1.6-Add-api-check-for-the-server)
+
+***
+### Gulp Automation
+* [Set up gulp]()
+* [Gulp task]()
+* [Gulp copy file and delete file]()
+* [Gulp browserfiy, uglify with gulp-util]()
