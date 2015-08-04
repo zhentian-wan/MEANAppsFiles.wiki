@@ -34,4 +34,4 @@
 * [BrowserSync](https://github.com/zhentian-wan/MEANAppsFiles/wiki/BrowserSync)
 * [Keep Gulp running with Plumber](https://github.com/zhentian-wan/MEANAppsFiles/wiki/Keep-gulp-running-with-Plumber)
 * [Automatic Browser Prefixing](https://github.com/zhentian-wan/MEANAppsFiles/wiki/Automatic-Browser-Prefixing)
-* [AngularJS annotation]()
+* [AngularJS annotation](https://github.com/zhentian-wan/MEANAppsFiles/wiki/AngularJS-Annotation)
