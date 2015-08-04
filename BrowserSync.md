@@ -1,6 +1,6 @@
 ### Install:
 ```bash
-npm install browser-sync gulp --save-dev
+npm install browser-sync --save-dev
 ```
 
 ### Using: 
